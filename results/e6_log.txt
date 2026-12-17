@@ -1,0 +1,34 @@
+california   a0.7_b0.0  randforest T=1 0.954  T=256 mean 4.310 median 0.279 | cart T=256 mean 3.906 median 0.273  t=4s
+california   a1.0_b0.0  randforest T=1 0.876  T=256 mean 0.620 median 0.280 | cart T=256 mean 0.589 median 0.261  t=7s
+california   a1.0_b1.0  randforest T=1 0.852  T=256 mean 1.838 median 0.346 | cart T=256 mean 1.845 median 0.328  t=10s
+california   a1.5_b0.0  randforest T=1 0.734  T=256 mean 0.341 median 0.284 | cart T=256 mean 0.283 median 0.249  t=13s
+california   a2.0_b0.0  randforest T=1 0.696  T=256 mean 0.315 median 0.288 | cart T=256 mean 0.250 median 0.239  t=15s
+kin8nm       a0.7_b0.0  randforest T=1 1.288  T=256 mean 5.948 median 0.476 | cart T=256 mean 4.582 median 0.457  t=22s
+kin8nm       a1.0_b0.0  randforest T=1 1.075  T=256 mean 0.890 median 0.474 | cart T=256 mean 0.832 median 0.433  t=24s
+kin8nm       a1.0_b1.0  randforest T=1 1.049  T=256 mean 1.913 median 0.474 | cart T=256 mean 1.799 median 0.427  t=27s
+kin8nm       a1.5_b0.0  randforest T=1 0.987  T=256 mean 0.512 median 0.473 | cart T=256 mean 0.449 median 0.415  t=29s
+kin8nm       a2.0_b0.0  randforest T=1 0.891  T=256 mean 0.499 median 0.472 | cart T=256 mean 0.441 median 0.423  t=32s
+cpu_act      a0.7_b0.0  randforest T=1 0.631  T=256 mean 6.729 median 0.111 | cart T=256 mean 6.051 median 0.106  t=37s
+cpu_act      a1.0_b0.0  randforest T=1 0.587  T=256 mean 0.511 median 0.117 | cart T=256 mean 0.532 median 0.108  t=40s
+cpu_act      a1.0_b1.0  randforest T=1 0.704  T=256 mean 1.616 median 0.135 | cart T=256 mean 1.791 median 0.160  t=43s
+cpu_act      a1.5_b0.0  randforest T=1 0.531  T=256 mean 0.164 median 0.111 | cart T=256 mean 0.154 median 0.107  t=46s
+cpu_act      a2.0_b0.0  randforest T=1 0.557  T=256 mean 0.130 median 0.123 | cart T=256 mean 0.100 median 0.110  t=49s
+skip abalone TypeError("Cannot interpret 'CategoricalDtype(categories=['F', 'I', 'M'], ordered=False, categories_dtype=str)' as a data type")
+elevators    a0.7_b0.0  randforest T=1 0.933  T=256 mean 4.542 median 0.265 | cart T=256 mean 4.750 median 0.249  t=58s
+elevators    a1.0_b0.0  randforest T=1 0.840  T=256 mean 0.678 median 0.265 | cart T=256 mean 0.694 median 0.248  t=61s
+elevators    a1.0_b1.0  randforest T=1 0.864  T=256 mean 1.533 median 0.317 | cart T=256 mean 1.694 median 0.331  t=65s
+elevators    a1.5_b0.0  randforest T=1 0.737  T=256 mean 0.319 median 0.275 | cart T=256 mean 0.301 median 0.249  t=68s
+elevators    a2.0_b0.0  randforest T=1 0.671  T=256 mean 0.288 median 0.268 | cart T=256 mean 0.252 median 0.241  t=71s
+wine_quality a0.7_b0.0  randforest T=1 1.235  T=256 mean 6.095 median 0.456 | cart T=256 mean 5.810 median 0.451  t=76s
+wine_quality a1.0_b0.0  randforest T=1 1.095  T=256 mean 0.723 median 0.473 | cart T=256 mean 0.720 median 0.455  t=79s
+wine_quality a1.0_b1.0  randforest T=1 0.995  T=256 mean 1.906 median 0.528 | cart T=256 mean 1.954 median 0.533  t=81s
+wine_quality a1.5_b0.0  randforest T=1 0.956  T=256 mean 0.528 median 0.487 | cart T=256 mean 0.496 median 0.464  t=83s
+wine_quality a2.0_b0.0  randforest T=1 0.899  T=256 mean 0.517 median 0.501 | cart T=256 mean 0.486 median 0.481  t=86s
+house_16H    a0.7_b0.0  randforest T=1 0.887  T=256 mean 4.917 median 0.173 | cart T=256 mean 4.526 median 0.162  t=93s
+house_16H    a1.0_b0.0  randforest T=1 0.753  T=256 mean 0.637 median 0.179 | cart T=256 mean 0.585 median 0.164  t=97s
+house_16H    a1.0_b1.0  randforest T=1 0.789  T=256 mean 1.701 median 0.232 | cart T=256 mean 1.853 median 0.245  t=101s
+house_16H    a1.5_b0.0  randforest T=1 0.657  T=256 mean 0.261 median 0.186 | cart T=256 mean 0.217 median 0.161  t=104s
+house_16H    a2.0_b0.0  randforest T=1 0.648  T=256 mean 0.229 median 0.191 | cart T=256 mean 0.174 median 0.167  t=108s
+news randforest {1: (4168, 4168), 16: (3173, 2295), 512: (2940, 2250)}
+news cart_forest {1: (4727, 4727), 16: (3560, 2328), 512: (3280, 2244)}
+done 141.0523271560669

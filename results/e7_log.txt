@@ -1,0 +1,31 @@
+california sym0.7 {'logratio_q10_q50_q90': [-0.154, 0.005, 0.163], 'logratio_T1_q10_q90': [-0.143, 0.166]} t=4s
+california sym1.5 {'logratio_q10_q50_q90': [-0.102, -0.007, 0.082], 'logratio_T1_q10_q90': [-0.107, 0.075]} t=5s
+california skew1 {'slope_through_origin': 0.32, 'r2_linear': 0.985, 'theta_hat': 0.318, 'hill_alpha_resid': 1.105} t=5s
+california lognormal {'slope_through_origin': 0.21, 'r2_linear': 0.807, 'theta_hat': 0.265, 'hill_alpha_resid': 1.53} t=6s
+california fraction of leaves with more than one distinct point: 4e-06
+kin8nm sym0.7 {'logratio_q10_q50_q90': [-0.145, 0.01, 0.176], 'logratio_T1_q10_q90': [-0.161, 0.187]} t=9s
+kin8nm sym1.5 {'logratio_q10_q50_q90': [-0.099, -0.001, 0.087], 'logratio_T1_q10_q90': [-0.111, 0.085]} t=9s
+kin8nm skew1 {'slope_through_origin': 0.319, 'r2_linear': 0.987, 'theta_hat': 0.225, 'hill_alpha_resid': 1.083} t=10s
+kin8nm lognormal {'slope_through_origin': 0.204, 'r2_linear': 0.783, 'theta_hat': 0.196, 'hill_alpha_resid': 1.538} t=10s
+kin8nm fraction of leaves with more than one distinct point: 5e-06
+cpu_act sym0.7 {'logratio_q10_q50_q90': [-0.159, -0.0, 0.165], 'logratio_T1_q10_q90': [-0.149, 0.179]} t=13s
+cpu_act sym1.5 {'logratio_q10_q50_q90': [-0.096, -0.003, 0.087], 'logratio_T1_q10_q90': [-0.089, 0.095]} t=14s
+cpu_act skew1 {'slope_through_origin': 0.322, 'r2_linear': 0.985, 'theta_hat': 0.313, 'hill_alpha_resid': 0.99} t=14s
+cpu_act lognormal {'slope_through_origin': 0.209, 'r2_linear': 0.795, 'theta_hat': 0.261, 'hill_alpha_resid': 1.435} t=14s
+cpu_act fraction of leaves with more than one distinct point: 8e-06
+elevators sym0.7 {'logratio_q10_q50_q90': [-0.14, 0.022, 0.187], 'logratio_T1_q10_q90': [-0.156, 0.168]} t=19s
+elevators sym1.5 {'logratio_q10_q50_q90': [-0.096, -0.004, 0.084], 'logratio_T1_q10_q90': [-0.094, 0.085]} t=19s
+elevators skew1 {'slope_through_origin': 0.32, 'r2_linear': 0.985, 'theta_hat': 0.244, 'hill_alpha_resid': 0.992} t=20s
+elevators lognormal {'slope_through_origin': 0.214, 'r2_linear': 0.807, 'theta_hat': 0.24, 'hill_alpha_resid': 1.604} t=20s
+elevators fraction of leaves with more than one distinct point: 3e-06
+wine_quality sym0.7 {'logratio_q10_q50_q90': [-0.157, 0.001, 0.164], 'logratio_T1_q10_q90': [-0.152, 0.158]} t=22s
+wine_quality sym1.5 {'logratio_q10_q50_q90': [-0.097, -0.003, 0.089], 'logratio_T1_q10_q90': [-0.099, 0.088]} t=22s
+wine_quality skew1 {'slope_through_origin': 0.322, 'r2_linear': 0.985, 'theta_hat': 0.262, 'hill_alpha_resid': 1.244} t=23s
+wine_quality lognormal {'slope_through_origin': 0.21, 'r2_linear': 0.801, 'theta_hat': 0.218, 'hill_alpha_resid': 1.567} t=23s
+wine_quality fraction of leaves with more than one distinct point: 9e-06
+house_16H sym0.7 {'logratio_q10_q50_q90': [-0.165, -0.003, 0.152], 'logratio_T1_q10_q90': [-0.141, 0.198]} t=27s
+house_16H sym1.5 {'logratio_q10_q50_q90': [-0.101, -0.009, 0.082], 'logratio_T1_q10_q90': [-0.092, 0.089]} t=28s
+house_16H skew1 {'slope_through_origin': 0.319, 'r2_linear': 0.986, 'theta_hat': 0.372, 'hill_alpha_resid': 0.949} t=28s
+house_16H lognormal {'slope_through_origin': 0.203, 'r2_linear': 0.78, 'theta_hat': 0.286, 'hill_alpha_resid': 1.865} t=29s
+house_16H fraction of leaves with more than one distinct point: 4e-06
+done 28.761460304260254

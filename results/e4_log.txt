@@ -1,0 +1,31 @@
+pd d=1 n=1000 done t=0s
+pd d=1 n=10000 done t=0s
+pd d=1 n=100000 done t=1s
+pd d=1 n=1000000 done t=7s
+pd d=2 n=1000 done t=7s
+pd d=2 n=10000 done t=7s
+pd d=2 n=100000 done t=8s
+pd d=2 n=1000000 done t=13s
+pd d=3 n=1000 done t=13s
+pd d=3 n=10000 done t=13s
+pd d=3 n=100000 done t=14s
+pd d=3 n=1000000 done t=20s
+manifold n=10000 t=20s
+manifold n=100000 t=20s
+manifold n=1000000 t=22s
+threshold ratio=1.25 t=24s
+threshold ratio=2.0 t=27s
+threshold ratio=4.0 t=29s
+{'ratio': 1.5, 'p': 0.05, 'sim': 0.0240234375, 'sim_se': 0.0015198023537078558, 'exact': 0.02425, 'slope_theta': 0.424}
+{'ratio': 1.5, 'p': 0.1, 'sim': 0.0521484375, 'sim_se': 0.0029397613262429037, 'exact': 0.045, 'slope_theta': 0.424}
+{'ratio': 1.5, 'p': 0.2, 'sim': 0.1134765625, 'sim_se': 0.0038618077321328336, 'exact': 0.12225, 'slope_theta': 0.424}
+{'ratio': 1.5, 'p': 0.3, 'sim': 0.20859375, 'sim_se': 0.005457577873929057, 'exact': 0.22, 'slope_theta': 0.424}
+{'ratio': 2.0, 'p': 0.05, 'sim': 0.036328125, 'sim_se': 0.0027635165868474987, 'exact': 0.04, 'slope_theta': 0.64925}
+{'ratio': 2.0, 'p': 0.1, 'sim': 0.06640625, 'sim_se': 0.0031249999999999997, 'exact': 0.07125, 'slope_theta': 0.64925}
+{'ratio': 2.0, 'p': 0.2, 'sim': 0.1478515625, 'sim_se': 0.0034639760751228404, 'exact': 0.148, 'slope_theta': 0.64925}
+{'ratio': 2.0, 'p': 0.3, 'sim': 0.259765625, 'sim_se': 0.006545154718795328, 'exact': 0.253, 'slope_theta': 0.64925}
+{'ratio': 3.0, 'p': 0.05, 'sim': 0.044921875, 'sim_se': 0.002916637602161734, 'exact': 0.03975, 'slope_theta': 0.82125}
+{'ratio': 3.0, 'p': 0.1, 'sim': 0.091015625, 'sim_se': 0.003174654339574822, 'exact': 0.09175, 'slope_theta': 0.82125}
+{'ratio': 3.0, 'p': 0.2, 'sim': 0.190625, 'sim_se': 0.005610604409146799, 'exact': 0.18925, 'slope_theta': 0.82125}
+{'ratio': 3.0, 'p': 0.3, 'sim': 0.2705078125, 'sim_se': 0.004799086865353756, 'exact': 0.29, 'slope_theta': 0.82125}
+done 53.6632878780365
